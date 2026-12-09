@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-labelledby="title-sanjukarihimo">
+	<title id="title-sanjukarihimo">三重仮紐</title>
+	<g stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+		<circle cx="100" cy="100" r="89"/>
+		<path d="M74 77h52v46H74Z"/>
+		<path d="M74 82h52M74 93h52M74 98h52M74 109h52M74 114h52M79 78v44m42-44v44"/>
+		<path d="M74 87 43 72 35 85l39 23M126 89l30 17 9-13-39-23M43 72l-5 8M156 106l5-8"/>
+		<path d="M36 86 29 98l13 8 12-10M164 93l7-12-13-8-12 9"/>
+	</g>
+</svg>

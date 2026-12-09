@@ -1,0 +1,93 @@
+/* Default Options */
+/* Media Query */
+/* Transform Font Size */
+/* --------------------------------- */
+.p-shop {
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--space-md);
+}
+.p-shop-section {
+  display: flex;
+  flex-direction: column;
+  row-gap: var(--space-xs);
+}
+.p-shop-section .image {
+  aspect-ratio: 3/2;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.p-shop-section .name {
+  font-size: calc(0.2840909091rem + 1.9886363636vw);
+  line-height: 1.2;
+  color: var(--link-color);
+}
+.p-shop-section .name span {
+  font-size: calc(0.6818181818rem + 2.2727272727vw);
+}
+.p-shop-section .text {
+  font-size: clamp(0.8125rem, 0.7613636364rem + 0.1420454545vw, 0.875rem);
+  text-align: justify;
+}
+.p-shop-section .data {
+  display: flex;
+  flex-direction: column;
+  row-gap: clamp(20px, 3vw, 30px);
+}
+.p-shop-section .data .list {
+  display: grid;
+  grid-template-columns: 25% 1fr;
+  column-gap: 10px;
+  row-gap: 10px;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+.p-shop-section .data .list dt {
+  color: var(--link-color);
+}
+@media screen and (min-width: 1080px) {
+  .p-shop-section {
+    display: grid;
+    grid-template-columns: var(--grid-column-guide);
+    column-gap: var(--space-xxs);
+    row-gap: var(--space-sm);
+  }
+  .p-shop-section .image {
+    grid-area: 1/1/2/10;
+  }
+  .p-shop-section .name {
+    grid-area: 1/10/2/13;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    writing-mode: vertical-rl;
+    letter-spacing: -0.4em;
+  }
+  .p-shop-section .name span {
+    letter-spacing: -0.5em;
+  }
+  .p-shop-section .text {
+    grid-area: 2/6/3/10;
+  }
+  .p-shop-section .data {
+    padding-inline-start: var(--space-xs);
+    grid-area: 2/10/3/13;
+  }
+  .p-shop-section.reverse .image {
+    grid-area: 1/4/2/13;
+  }
+  .p-shop-section.reverse .name {
+    grid-area: 1/1/2/4;
+    justify-content: end;
+  }
+  .p-shop-section.reverse .text {
+    grid-area: 2/4/3/8;
+  }
+  .p-shop-section.reverse .data {
+    padding-inline-start: 0;
+    padding-inline-end: var(--space-xs);
+    grid-area: 2/1/3/4;
+  }
+}
+
+/* --------------------------------- */

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-labelledby="title-obimakura">
+	<title id="title-obimakura">帯枕</title>
+	<g stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+		<circle cx="100" cy="100" r="89"/>
+		<path d="M61 82q39-23 78 0 8 5 8 21v10q0 12-12 15-35 9-70 0-12-3-12-15v-10q0-16 8-21Z"/>
+		<path d="M61 87q39-18 78 0M60 91q-6 13 0 29m80-29q6 13 0 29M66 127q34-6 68 0"/>
+		<path d="m54 103-23 16 7 11 17-12m91-15 23 16-7 11-17-12M31 119l-6 14 12 5 6-11m126-8 6 14-12 5-6-11"/>
+	</g>
+</svg>

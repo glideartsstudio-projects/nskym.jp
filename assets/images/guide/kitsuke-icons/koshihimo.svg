@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-labelledby="title-koshihimo">
+	<title id="title-koshihimo">腰紐</title>
+	<g stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+		<circle cx="100" cy="100" r="89"/>
+		<path d="M55 72 132 64Q141 63 144 71L151 89Q153 96 145 99L74 119 65 105 134 85 130 77 60 94Z"/>
+		<path d="m74 119 64-17 8 17-77 22Q61 143 57 135L49 119Q45 111 53 107l12-4M61 94l8 13M66 125l71-20M59 132l79-22"/>
+		<path d="m57 135 5 13 20-6-5-11M65 143l3 4m2-6 3 4m2-6 3 4"/>
+	</g>
+</svg>

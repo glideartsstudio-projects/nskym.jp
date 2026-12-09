@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-labelledby="title-towel">
+	<title id="title-towel">タオル</title>
+	<g stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+		<circle cx="100" cy="100" r="89"/>
+		<path d="m45 86 83-18 28 25-84 21Z"/>
+		<path d="M45 86v28l27 26 84-22V93M72 114v26M49 109l23 23 80-21M49 103l23 23 80-21"/>
+		<path d="m53 86 73-15 20 19-73 18Z" stroke-dasharray="2 3"/>
+		<path d="m81 122 2 2m7-4 2 2m7-4 2 2m7-4 2 2m7-4 2 2m7-4 2 2m7-4 2 2"/>
+	</g>
+</svg>

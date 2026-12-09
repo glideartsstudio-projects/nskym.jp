@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-labelledby="title-korin-belt">
+	<title id="title-korin-belt">コーリンベルト</title>
+	<g stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+		<circle cx="100" cy="100" r="89"/>
+		<g transform="rotate(-15 100 100)"><path d="M51 91h98v18H51ZM61 95h77m-77 10h77"/>
+		<rect x="93" y="87" width="20" height="26" rx="3"/><path d="M100 91v18m6-18v18"/>
+		<path d="M51 95h-8m8 10h-8m106-10h8m-8 10h8"/>
+		<rect x="28" y="84" width="15" height="32" rx="4"/><rect x="157" y="84" width="15" height="32" rx="4"/>
+		<path d="M32 89h7v18h-7Zm129 0h7v18h-7ZM31 112h9m120 0h9"/></g>
+	</g>
+</svg>

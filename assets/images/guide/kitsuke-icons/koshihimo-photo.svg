@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-labelledby="koshihimo-title">
+	<title id="koshihimo-title">二つ折りの腰紐</title>
+	<g stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M38 118 139 55 151 69 91 152 78 154 77 141 113 92 48 135Z"/>
+		<path d="M139 55 113 92"/>
+		<path d="m41 122 84-53M81 142l64-73" stroke-width="0.85"/>
+		<path d="m46 131 3-2m31 20 9-2" stroke-width="0.85"/>
+	</g>
+</svg>

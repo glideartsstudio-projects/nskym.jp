@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-labelledby="title-obi-ita-front">
+	<title id="title-obi-ita-front">帯板（前板）</title>
+	<g stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+		<circle cx="100" cy="100" r="89"/>
+		<path d="M40 88Q40 80 49 77Q100 64 151 77Q160 80 160 88v31q0 6-7 7Q100 135 47 126q-7-1-7-7Z"/>
+		<path d="M46 88q54-17 108 0v30q-54 10-108 0Z"/>
+		<path d="M40 100 31 103v13l9 1m120-17 9 3v13l-9 1M31 107h-7v13q76 27 152 0v-13h-7"/>
+	</g>
+</svg>

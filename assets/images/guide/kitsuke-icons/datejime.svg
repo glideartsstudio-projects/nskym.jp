@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" fill="none" role="img" aria-labelledby="title-datejime">
+	<title id="title-datejime">伊達締め</title>
+	<g stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+		<circle cx="100" cy="100" r="89"/>
+		<path d="m51 77 79-11 20 24-4 36-79 14-20-24Z"/>
+		<path d="m51 77 20 24 79-11M71 101l-4 39m-20-24 21 24M55 83l78-11M58 88l79-11M61 93l80-11M64 98l81-11M70 110l78-13M69 116l78-13M68 122l79-13M68 128l78-13M68 134l78-13"/>
+		<path d="m92 72 20 23-4 38m-7-63 20 23-4 38"/>
+	</g>
+</svg>
